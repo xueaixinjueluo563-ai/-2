@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>排班工资助手</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🍽 排班工资助手</h1>
+
+</header>
+
+<div class="container">
+
+<div class="card summary">
+
+<div>
+
+<h2 id="monthHours">0</h2>
+
+<p>本月工时</p>
+
+</div>
+
+<div>
+
+<h2 id="monthSalary">￥0</h2>
+
+<p>本月工资</p>
+
+</div>
+
+<div>
+
+<h2 id="monthDays">0</h2>
+
+<p>排班天数</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h3>今日排班</h3>
+
+<p id="todayShift">
+
+暂无排班
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>时薪设置</h3>
+
+<input
+type="number"
+id="hourlyRate"
+placeholder="请输入时薪">
+
+<button
+id="saveRate">
+
+保存时薪
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>添加排班</h3>
+
+<label>日期</label>
+
+<input
+type="date"
+id="workDate">
+
+<label>开始时间</label>
+
+<input
+type="time"
+id="startTime">
+
+<label>结束时间</label>
+
+<input
+type="time"
+id="endTime">
+
+<label>休息(分钟)</label>
+
+<input
+type="number"
+id="breakTime"
+value="60">
+
+<button
+id="saveShift">
+
+保存排班
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h3>排班记录</h3>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>日期</th>
+
+<th>班次</th>
+
+<th>工时</th>
+
+<th>工资</th>
+
+<th>操作</th>
+
+</tr>
+
+</thead>
+
+<tbody id="shiftTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
